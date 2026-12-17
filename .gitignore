@@ -1,0 +1,13 @@
+.lite/
+dist/
+__pycache__/
+*.py[cod]
+*.pyz
+*.zip
+*.db
+*.sqlite*
+.venv/
+.env*
+config.json
+jobs.jsonl
+!portable/examples/jobs.jsonl

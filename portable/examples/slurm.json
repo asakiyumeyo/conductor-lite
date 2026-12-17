@@ -1,0 +1,9 @@
+{
+  "site": "cluster",
+  "backend": "slurm",
+  "slots": 2,
+  "interval": 20,
+  "min_free_mb": 512,
+  "slurm_args": ["--time=00:05:00", "--cpus-per-task=1", "--mem=256M"],
+  "hub_url": ""
+}

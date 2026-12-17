@@ -1,0 +1,2 @@
+{"id":"hello","argv":["python3","-c","print('hello')"],"cwd":"."}
+{"id":"square-9","argv":["python3","-c","print(9**2)"],"cwd":"."}

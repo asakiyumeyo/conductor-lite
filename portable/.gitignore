@@ -1,0 +1,7 @@
+.lite/
+dist/
+__pycache__/
+*.pyc
+.venv/
+/config.json
+/jobs.jsonl

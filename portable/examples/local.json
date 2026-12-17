@@ -1,0 +1,9 @@
+{
+  "site": "workstation",
+  "backend": "local",
+  "slots": 2,
+  "interval": 2,
+  "min_free_mb": 512,
+  "slurm_args": [],
+  "hub_url": ""
+}
